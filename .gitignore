@@ -1,0 +1,83 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# ----------------------------
+# Node / React
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# React build output
+dist/
+build/
+
+# ----------------------------
+# VS Code
+# ----------------------------
+.vscode/settings.json
+
+# ----------------------------
+# macOS
+# ----------------------------
+.DS_Store
+
+# ----------------------------
+# Database
+# ----------------------------
+*.sqlite
+*.db
+
+# PostgreSQL local data folders
+pgdata/
+
+# ----------------------------
+# Temporary files
+# ----------------------------
+*.tmp
+*.temp
+*.bak
+.cache/
+
+# ----------------------------
+# OS files
+# ----------------------------
+Thumbs.db
+
+# ----------------------------
+# Terraform (future)
+# ----------------------------
+.terraform/
+
+# ----------------------------
+# Docker
+# ----------------------------
+docker-compose.override.yml
